@@ -1,5 +1,5 @@
 -- Toolbar shortcut (shortcut bar button) that opens the research queue window
-local GRAPHICS = '__factorio-research-queue-for-space_age__/graphics/'
+local GRAPHICS = '__research-queue-with-drag-and-drop__/graphics/'
 
 data:extend{
   {

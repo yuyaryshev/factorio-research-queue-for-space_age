@@ -1,5 +1,5 @@
 -- Sprites cut out of graphics/icons.png (32x32 cells; black variant left, white variant right)
-local ICONS = '__factorio-research-queue-for-space_age__/graphics/icons.png'
+local ICONS = '__research-queue-with-drag-and-drop__/graphics/icons.png'
 
 local function cell(name, column, row)
   return {

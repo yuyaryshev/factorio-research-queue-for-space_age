@@ -1,13 +1,14 @@
 {
-  "name": "factorio-research-queue-for-space_age",
-  "version": "1.0.4",
+  "name": "research-queue-with-drag-and-drop",
+  "version": "1.0.5",
   "title": "Research Queue With Drag and drop",
-  "author": "cmnielsen",
+  "author": "thelordodin",
   "contact": "",
   "homepage": "https://github.com/yuyaryshev/factorio-research-queue-for-space_age",
-  "description": "Drag technologies to reorder research while keeping prerequisites in the right order. Includes filtering, translated search and research time estimates. Requires Factorio 2.1. Based on Extended Research Queue by cmnielsen, inspired by the earlier mods by sh4dow and sonaxaton.",
+  "description": "Fork of Extended Research Queue for version 2.x by cmnielsen. The only feature I added is drag and drop for queued research. If cmnielsen merges my pull request, I will remove this fork from the Mod Portal.",
   "factorio_version": "2.1",
   "dependencies": [
-    "base >= 2.1.0"
+    "base >= 2.1.0",
+    "! factorio-research-queue-for-space_age"
   ]
 }

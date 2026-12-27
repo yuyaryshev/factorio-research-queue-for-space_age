@@ -1,4 +1,10 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.0.5
+Date: 2026-12-27
+  Changes:
+    - Assigned this fork its own Mod Portal ID. Disable the original mod before enabling this version.
+
+---------------------------------------------------------------------------------------------------
 Version: 1.0.4
 Date: 2026-12-27
   Changes:
