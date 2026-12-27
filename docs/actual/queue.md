@@ -1,6 +1,6 @@
-# Очередь исследований с перетаскиванием
+# Research Queue With Drag and drop
 
-Версия 1.0.3 для Factorio 2.1. [Исходный мод](https://github.com/cmnielsen/factorio-research-queue-for-space_age) и [форк](https://github.com/yuyaryshev/factorio-research-queue-for-space_age) используют один идентификатор. Для сборки выполните `python package.py` из корня проекта. Поместите ZIP из `dist` в папку `mods` выбранной игры и включите эту версию.
+Версия 1.0.4 для Factorio 2.1. [Исходный мод](https://github.com/cmnielsen/factorio-research-queue-for-space_age) и [форк](https://github.com/yuyaryshev/factorio-research-queue-for-space_age) используют один идентификатор. Для сборки выполните `python package.py` из корня проекта. Поместите ZIP из `dist` в папку `mods` выбранной игры и включите эту версию.
 
 ## Управление
 

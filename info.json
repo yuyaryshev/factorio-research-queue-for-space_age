@@ -1,11 +1,11 @@
 {
   "name": "factorio-research-queue-for-space_age",
-  "version": "1.0.3",
-  "title": "Extended Research Queue",
+  "version": "1.0.4",
+  "title": "Research Queue With Drag and drop",
   "author": "cmnielsen",
   "contact": "",
   "homepage": "https://github.com/yuyaryshev/factorio-research-queue-for-space_age",
-  "description": "WARNING: Version 1.0.1 and newer require Factorio 2.1. If you play Factorio 2.0.77 or older, use version 1.0.0 of this mod. An improved GUI for managing the research queue, with filtering, translated search, queue controls, research time estimates and prerequisite information. Inspired by the earlier mods Extended Research Queue (sh4dow) and Research Queue (sonaxaton).",
+  "description": "Drag technologies to reorder research while keeping prerequisites in the right order. Includes filtering, translated search and research time estimates. Requires Factorio 2.1. Based on Extended Research Queue by cmnielsen, inspired by the earlier mods by sh4dow and sonaxaton.",
   "factorio_version": "2.1",
   "dependencies": [
     "base >= 2.1.0"

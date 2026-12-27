@@ -1,7 +1,7 @@
-# Extended Research Queue for Factorio 2.1
+# Research Queue With Drag and drop
 
 This [fork of cmnielsen's mod](https://github.com/cmnielsen/factorio-research-queue-for-space_age)
-adds drag-and-drop reordering to the research queue.
+adds drag-and-drop reordering to the research queue in Factorio 2.1.
 
 Press **Shift + T**. Hold the left mouse button on the ribbed grip beside a
 technology, then release over a gold line. Right-click to cancel. Moving an
