@@ -1,4 +1,11 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.0.3
+Date: 2026-12-27
+  Features:
+    - Drag research by the grip on its left and drop it on an insertion line.
+    - Move crossed prerequisites up and dependent technologies down with the selected research.
+
+---------------------------------------------------------------------------------------------------
 Version: 1.0.2
 Date: 2026-10-31
   Info:
